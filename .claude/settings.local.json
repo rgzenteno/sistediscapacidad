@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(php *)",
+      "Bash(npx vite *)",
+      "Bash(node *)",
+      "Bash(xargs grep -l \"fields = \\\\|fields.value = \\\\|const.*[Ff]ields\")",
+      "Bash(npx vue-tsc *)",
+      "Bash(git check-ignore *)"
+    ]
+  }
+}

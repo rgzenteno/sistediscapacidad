@@ -1,0 +1,13 @@
+{
+    "permissions": {
+        "deny": [
+            "Read(./.env)",
+            "Read(./.env.*)",
+            "Read(**/.env*)",
+            "Read(./config/database.php)",
+            "Read(**/secrets/**)",
+            "Read(**/*.pem)",
+            "Read(**/*.key)"
+        ]
+    }
+}
